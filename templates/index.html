@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>国庆头像生成器 - 为祖国庆生</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-flag"></i> 国庆头像生成器</h1>
+            <p>上传您的头像，AI将为您添加精美国庆元素，共同庆祝祖国76周年华诞！</p>
+        </header>
+
+        <main>
+            <div class="card">
+                <h2 class="card-title"><i class="fas fa-cloud-upload-alt"></i> 上传头像</h2>
+                <div class="upload-section">
+                    <div class="upload-area" id="uploadArea">
+                        <div class="upload-placeholder">
+                            <div class="upload-icon">📁</div>
+                            <p>点击选择图片或拖拽图片到此处</p>
+                            <p class="hint">支持 JPG、PNG 格式，大小不超过 5MB</p>
+                        </div>
+                        <input type="file" id="imageInput" accept="image/*" hidden>
+                    </div>
+                    
+                    <div class="preview-section" id="previewSection" style="display: none;">
+                        <div class="image-preview">
+                            <img id="previewImage" src="" alt="Preview">
+                        </div>
+                        <button id="changeImageBtn" class="change-btn">更换图片</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2 class="card-title"><i class="fas fa-paint-brush"></i> 选择国庆元素</h2>
+                <div class="prompt-section">
+                    <label for="promptInput">国庆主题元素:</label>
+                    <select id="promptInput" class="prompt-select">
+                        <option value="红旗飘扬，背景是金色烟花">红旗飘扬，背景是金色烟花</option>
+                        <option value="天安门广场前的国庆庆典">天安门广场前的国庆庆典</option>
+                        <option value="大红灯笼和金色麦穗装饰">大红灯笼和金色麦穗装饰</option>
+                        <option value="牡丹花和烟花背景">牡丹花和烟花背景</option>
+                        <option value="长城和烟花">长城和烟花</option>
+                        <option value="熊猫和国庆元素">熊猫和国庆元素</option>
+                    </select>
+                    <p class="hint">为确保生成符合国庆主题的头像，我们已预设了国庆元素选项</p>
+                </div>
+            </div>
+
+            <button id="generateBtn" class="generate-btn" disabled>
+                <i class="fas fa-magic"></i> 生成国庆头像
+            </button>
+
+            <div class="loading" id="loadingSection">
+                <div class="spinner"></div>
+                <p>正在生成您的专属国庆头像，请稍候...</p>
+            </div>
+
+            <div class="card result-section" id="resultSection">
+                <h2 class="card-title"><i class="fas fa-star"></i> 生成成功！</h2>
+                <div class="result-preview">
+                    <img id="resultImage" src="" alt="Generated Avatar">
+                </div>
+                <p>您的国庆头像已生成，快保存分享给朋友们吧！</p>
+                <div class="result-actions">
+                    <button id="downloadBtn" class="download-btn">
+                        <i class="fas fa-download"></i> 下载头像
+                    </button>
+                    <button id="regenerateBtn" class="regenerate-btn">
+                        <i class="fas fa-redo"></i> 重新生成
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p><i class="fas fa-heart" style="color: #DE2910;"></i> 祖国生日快乐！庆祝中华人民共和国成立76周年！ <i class="fas fa-heart" style="color: #DE2910;"></i></p>
+            <p>© 2025 国庆头像生成器 - 用AI技术为祖国庆生</p>
+        </footer>
+    </div>
+
+    <script src="/static/js/main.js"></script>
+</body>
+</html>
